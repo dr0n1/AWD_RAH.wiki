@@ -221,7 +221,7 @@ Post方式：
 
 比如裁判下发的ssh地址为`x.x.x.x:2222 密码：ctf@awd`，就可以知道所有队伍都是这个密码。而且有些比赛不设置防御时间，一开始就能连到其他队伍的ssh（这里就不得不提到某年的宁波市awd）
 
-#### ssh扫描
+### ssh扫描
 
 ![](https://lewiserii.oss-cn-hangzhou.aliyuncs.com/rah/rah-15.png)
 
